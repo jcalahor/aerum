@@ -1,0 +1,14 @@
+[package]
+name = "aerum-server"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "aerum-server"
+path = "src/main.rs"
+
+[dependencies]
+aerum-core = { path = "../aerum-core" }
+aerum-rs = { path = "../aerum-rs" }

@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/aerum-core",
+    "crates/aerum-rs",
+    "crates/aerum-server",
+    "crates/aerum-client",
+]
+
+[workspace.dependencies]
+aeron-rs = "0.1"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["jcalahor@scmglobe.com"]
+license = "MIT OR Apache-2.0"
